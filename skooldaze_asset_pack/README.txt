@@ -13,3 +13,5 @@ Notes:
 - These are AI-generated concept sheets, not hand-separated production sprites.
 - The clearest actual spritesheet in this pack is 02_school_pixel_sheet_v2.png.
 - If you want, the next step would be to cut these into separate files or rebuild them as a strict grid atlas.
+
+Buy me a coffee: https://buymeacoffee.com/dhooksterm
