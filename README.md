@@ -68,3 +68,5 @@ To enable it in your repo settings:
 3. Push to `main` (or run the workflow manually) and your game will be published.
 
 [Buy me a coffee](https://buymeacoffee.com/dhooksterm)
+
+Donate with crypto — Solana (SOL): `G7UcLGoFL8fMuJk1D2eHBCtX8sLYedLZygg4kmK9Kwuw`
